@@ -1,0 +1,16 @@
+[project]
+name = "bedrock-rag-platform"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "C4", "S"]
+ignore = ["S101", "S104", "S324"]  # asserts in tests, bind 0.0.0.0 in container, md5 in test stub
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
