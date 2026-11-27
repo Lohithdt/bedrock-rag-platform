@@ -16,7 +16,6 @@ variable "container_port" {
   default = 8000
 }
 
-data "aws_caller_identity" "me" {}
 data "aws_partition" "p" {}
 
 locals {
