@@ -11,3 +11,4 @@ infra/backend.tf
 *.tfplan
 .env
 .rag-index/
+CLAUDE.md
